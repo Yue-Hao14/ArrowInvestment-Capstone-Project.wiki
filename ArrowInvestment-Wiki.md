@@ -1,4 +1,4 @@
-# Welcome to the ArrowInvestment-Capstone-Project wiki!
+# Welcome to the ArrowInvestment-Capstone-Project Wiki!
 
 ## Wiki Link
 * [MVP Feature List](https://github.com/Yue-Hao14/ArrowInvestment-Capstone-Project/blob/main/Documentation/Feature%20List.md)
