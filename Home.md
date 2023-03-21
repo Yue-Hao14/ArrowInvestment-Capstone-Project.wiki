@@ -10,7 +10,7 @@
 * Hosting: Render
 
 ## Database Schema
-![ArrowInvestment DB Schema](https://user-images.githubusercontent.com/105403119/226734904-42bf54e0-d52f-4509-ac50-93abdd2a167a.png)
+![ArrowInvestment DB Schema](https://user-images.githubusercontent.com/105403119/226737974-0d655098-3f93-48eb-a29a-22a957370f02.png)
 
 ## Wireframes
 
