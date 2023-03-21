@@ -3,7 +3,6 @@
 ## Wiki Links
 * [MVP Feature List](https://github.com/Yue-Hao14/ArrowInvestment-Capstone-Project/blob/main/Documentation/Feature%20List.md)
 * [MVP User Stories](https://github.com/Yue-Hao14/ArrowInvestment-Capstone-Project/blob/main/Documentation/User%20Stories.md)
-* [MVP Wireframes](https://github.com/Yue-Hao14/ArrowInvestment-Capstone-Project/tree/main/Documentation/Wireframes)
 
 ## Tech Stack:
 * Back-end: Python, Postgres, Flask, SQLite
