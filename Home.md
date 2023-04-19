@@ -10,7 +10,7 @@
 * Hosting: Render
 
 ## Database Schema
-![DB Schema](https://user-images.githubusercontent.com/105403119/226741796-95fdb98b-0e2b-4131-80a3-768144028ce7.png)
+![DB Schema](https://user-images.githubusercontent.com/105403119/233177047-6518bb4e-8794-47e4-b5ae-304c1be57af1.png)
 
 ## Wireframes
 
